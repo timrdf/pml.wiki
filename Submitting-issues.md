@@ -1,6 +1,6 @@
 We are using the [issue tracker](https://github.com/timrdf/pml/issues) on this project to handle the following:
 
-* Requests for help in using [PROV-O](http://www.w3.org/TR/prov-o/) in your application(s).
+* [Requests for help](https://github.com/timrdf/pml/issues?labels=question&page=1&state=open) in using [PROV-O](http://www.w3.org/TR/prov-o/) in your application(s).
     * If you are working on your own project, but aren't quite sure how to model it using PROV-O, [submit an issue](https://github.com/timrdf/pml/issues/new) describing what you need.
     * Tim and Jim will give you modeling advice.
 * Requests for new terms in PML 3
