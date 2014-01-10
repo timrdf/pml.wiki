@@ -3,6 +3,10 @@
 * http://vocab.deri.ie/cogs
 * http://lov.okfn.org/dataset/lov/details/vocabulary_cogs.html
 
+### What we will cover
+
+This page provides some comments on the *COGS Vocabulary for describing ETL and data transformation activities*, with an eye towards adopting it for a variety of projects.
+
 ### Let's get to it
 
 Typos:
