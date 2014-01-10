@@ -22,3 +22,4 @@ Suggestions:
 * Replace cogs:RDFGraph with void:Dataset
 * Replace cogs:Triple with rdf:Statement
 * Alignments with http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html ?
+* cogs:ValueCalculation is the *result*, not a subclass of ValueOperation.
