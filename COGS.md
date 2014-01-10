@@ -21,3 +21,4 @@ Suggestions:
 * Replace cogs:isPartOf with dcterms:isPartOf.
 * Replace cogs:RDFGraph with void:Dataset
 * Replace cogs:Triple with rdf:Statement
+* Alignments with http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html ?
