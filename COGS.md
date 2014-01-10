@@ -11,3 +11,4 @@ Questions:
 Suggestions:
 * LoadingType is unnecessary; it's superclass Loading *is* the type.
 * cogs:PerformanceIndicator and cogs:ExecutionStatus are not an Executions, so they should not be subclasses.
+* Replace cogs:isPartOf with dcterms:isPartOf.
