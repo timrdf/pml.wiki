@@ -31,7 +31,7 @@ Questions:
 
 Suggestions:
 * LoadingType is unnecessary; it's superclass Loading *is* the type.
-* cogs:PerformanceIndicator and cogs:ExecutionStatus are not an Executions, so they should not be subclasses.
+* cogs:PerformanceIndicator and cogs:ExecutionStatus are not an Executions, they are measures of the Execution. They should not be subclasses of Execution.
 * Replace cogs:isPartOf with dcterms:isPartOf.
 * Replace cogs:RDFGraph with void:Dataset
 * Replace cogs:Triple with rdf:Statement
