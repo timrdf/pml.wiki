@@ -19,7 +19,7 @@ Nice:
 Notes:
 * cogs:Transformation's cogs:hasStartPoint and cogs:endStartPoint indicate compositional workflow.
 
-Maintenance issues:
+Maintenance hiccups:
 * cogs:Query doesn't have a comment.
 * cogs:DatetimeConversion is missing a comment.
 * Typo: "A serie of objects placed in line."
