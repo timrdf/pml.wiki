@@ -9,12 +9,12 @@ This page provides some comments on the **COGS Vocabulary for describing ETL and
 
 ### Let's get to it
 
-Typos:
-* "A serie of objects placed in line."
-
 Omissions:
 * cogs:Query doesn't have a comment.
 * cogs:DatetimeConversion is missing a comment.
+
+Typos:
+* "A serie of objects placed in line."
 
 Questions:
 * Is "Loading" a prospective class? It's a plan to do the loading? Then, LoadingProcess would be the retrospective activity. Can ConstructiveMerge be either prospective or retrospective?
