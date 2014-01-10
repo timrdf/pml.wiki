@@ -29,3 +29,4 @@ Suggestions:
 * Replace cogs:Triple with rdf:Statement
 * Alignments with http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html ?
 * cogs:ValueCalculation is the *result*, not a subclass of ValueOperation.
+* For prospective planning, alignments with http://lov.okfn.org/dataset/lov/details/vocabulary_p-plan.html ?
