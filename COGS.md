@@ -9,6 +9,8 @@ This page provides some comments on the **COGS Vocabulary for describing ETL and
 
 ### Let's get to it
 
+I made a diagram of the vocabulary: [pdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/cogs.pdf?raw=true).
+
 Omissions:
 * cogs:Query doesn't have a comment.
 * cogs:DatetimeConversion is missing a comment.
