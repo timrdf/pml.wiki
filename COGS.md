@@ -12,7 +12,7 @@ This page provides some comments on the **COGS Vocabulary for describing ETL and
 I made a diagram of the vocabulary: [pdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/cogs.pdf?raw=true).
 
 Nice:
-* cogs:isExpressedBy allows us to model the abstract Transformation AND any one of its concrete forms.
+* cogs:isExpressedBy allows us to model the abstract Transformation AND any one of its concrete forms. Related to Leo's [abstract workflows](http://trust.utep.edu/wdo/).
 
 Omissions:
 * cogs:Query doesn't have a comment.
