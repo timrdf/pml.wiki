@@ -1,4 +1,9 @@
-http://vocab.deri.ie/cogs
+### What is first
+
+* http://vocab.deri.ie/cogs
+* http://lov.okfn.org/dataset/lov/details/vocabulary_cogs.html
+
+### Let's get to it
 
 Questions:
 * Is "Loading" a prospective class? It's a plan to do the loading? Then, LoadingProcess would be the retrospective activity. Can ConstructiveMerge be either prospective or retrospective?
