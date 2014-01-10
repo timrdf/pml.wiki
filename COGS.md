@@ -5,6 +5,10 @@
 
 ### Let's get to it
 
+Typos:
+
+* "A serie of objects placed in line."
+
 Questions:
 * Is "Loading" a prospective class? It's a plan to do the loading? Then, LoadingProcess would be the retrospective activity. Can ConstructiveMerge be either prospective or retrospective?
 
