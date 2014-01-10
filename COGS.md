@@ -19,12 +19,10 @@ Nice:
 Notes:
 * cogs:Transformation's cogs:hasStartPoint and cogs:endStartPoint indicate compositional workflow.
 
-Omissions:
+Maintenance issues:
 * cogs:Query doesn't have a comment.
 * cogs:DatetimeConversion is missing a comment.
-
-Typos:
-* "A serie of objects placed in line."
+* Typo: "A serie of objects placed in line."
 
 Questions:
 * Is "Loading" a prospective class? It's a plan to do the loading? Then, LoadingProcess would be the retrospective activity. Can ConstructiveMerge be either prospective or retrospective?
