@@ -14,6 +14,9 @@ I made a diagram of the vocabulary: [pdf](https://github.com/timrdf/csv2rdf4lod-
 Nice:
 * cogs:isExpressedBy allows us to model the abstract Transformation AND any one of its concrete forms. Related to Leo's [abstract workflows](http://trust.utep.edu/wdo/).
 
+Notes:
+* cogs:Transformation's cogs:hasStartPoint and cogs:endStartPoint indicate compositional workflow.
+
 Omissions:
 * cogs:Query doesn't have a comment.
 * cogs:DatetimeConversion is missing a comment.
