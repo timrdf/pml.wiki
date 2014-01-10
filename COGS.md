@@ -27,6 +27,7 @@ Typos:
 Questions:
 * Is "Loading" a prospective class? It's a plan to do the loading? Then, LoadingProcess would be the retrospective activity. Can ConstructiveMerge be either prospective or retrospective?
 * What is the difference between cogs:Transformation and cogs:TransformationProcess? Is the former prospective, and the latter retrospective?
+* What is the difference between cogs:Loading and cogs:LoadingProcess? Is the former prospective, and the latter retrospective?
 
 Suggestions:
 * LoadingType is unnecessary; it's superclass Loading *is* the type.
