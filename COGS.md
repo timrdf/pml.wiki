@@ -30,7 +30,7 @@ Questions:
 * What is the difference between cogs:Loading and cogs:LoadingProcess? Is the former prospective, and the latter retrospective?
 
 Suggestions:
-* LoadingType is unnecessary; it's superclass Loading *is* the type.
+* LoadingType is unnecessary; it's superclass Loading *is* the type. LoadingType should be stitched out, so that its subclasses (e.g. cogs:IncrementalLoad ) are instead subclass of its superclass (Loading).
 * cogs:PerformanceIndicator and cogs:ExecutionStatus are not an Executions, they are measures of the Execution. They should not be subclasses of Execution.
 * Replace cogs:isPartOf with dcterms:isPartOf.
 * Replace cogs:RDFGraph with void:Dataset
