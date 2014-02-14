@@ -61,7 +61,7 @@ The difference between prospective and retrospective has come up a lot, mostly b
 
 :joey_row
    a cogs:Row; 
-   prov:value "<999,joey,45>";
+   prov:value "999,joey,45";
 .
 
 <plan/101>
