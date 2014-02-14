@@ -27,6 +27,7 @@ Maintenance hiccups:
 Questions:
 * Is "Loading" a prospective class? It's a plan to do the loading? Then, LoadingProcess would be the retrospective activity. Can ConstructiveMerge be either prospective or retrospective?
 * What is the difference between cogs:Transformation and cogs:TransformationProcess? Is the former prospective, and the latter retrospective?
+    * A cogs:Transformation is a prov:Activity that prov:uses cogs:Objects and prov:generates cogs:Objects. For example, an instance of cogs:InsertRow activity uses a certain cogs:Table “t1” and generates another cogs:Table “t2", where “t2” has one more row than “t1”. (You can also use prov:specializationOf to say “t1” and “t2” are special cases of the more general cogs:Table that has any number of rows, but lives on a certain server). [Andre-approved]
 * What is the difference between cogs:Loading and cogs:LoadingProcess? Is the former prospective, and the latter retrospective?
 
 Suggestions:
