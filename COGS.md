@@ -43,16 +43,42 @@ Suggestions:
 
 #### Ramblings
 
+The question about the difference between prospective and retrospective has come up a lot, so I wanted to put together an example of how cogs:Transformation could be modeled as both, and how a prospective instance could become a retrospective instance after it was performed.
+
 ```
 <tables/people>
+   a cogs:Table;
+   rdfs:comment "The general table, regardless of contents, i.e. how many rows it has";
    prov:atLocation <odbc/blahblah>;
 .
 
+<tables/people/at/2014-Feb-14>
+   a cogs:Table;
+   prov:specializationOf <tables/people>;
+   sio:count 100;
+.
 
+:joey_row
+   a cogs:Row; 
+   prov:value "<999,joey,45>";
+.
 
-:transform_plan
+<plan/101>
    a cogs:InsertRow, cogs:Transformation, prov:Plan;
-   :foo "<999,joey,45>";
+   :foo <tables/people>;
+   :bar :joey_row;
+.
+
+<insertion/101>
+   a cogs:InsertRow, cogs:Transformation, prov:Activity;
+   :foo <tables/people>;
+   :bar :joey_row;
+.
+
+<tables/people/at/2014-Feb-15>
+   a cogs:Table;
+   prov:specializationOf <tables/people>;
+   sio:count 101;
 .
 ```
 
