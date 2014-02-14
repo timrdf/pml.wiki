@@ -71,13 +71,15 @@ The difference between prospective and retrospective has come up a lot, mostly b
 
 <insertion/101>
    a cogs:InsertRow, cogs:Transformation, prov:Activity;
-   :foo <tables/people>;
-   :bar :joey_row;
+   prov:used <tables/people/at/2014-Feb-14>,
+             :joey_row;
+   prov:generated <tables/people/at/2014-Feb-15>;
 .
 
 <tables/people/at/2014-Feb-15>
    a cogs:Table;
    prov:specializationOf <tables/people>;
+   prov:wasDerivedFrom   <tables/people/at/2014-Feb-14>;
    sio:count 101;
 .
 ```
