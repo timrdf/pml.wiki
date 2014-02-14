@@ -55,6 +55,7 @@ The difference between prospective and retrospective has come up a lot, mostly b
 <tables/people/at/2014-Feb-14>
    a cogs:Table;
    prov:specializationOf <tables/people>;
+   prov:generatedAtTime "2014-02-14T23:18:24+00:00"^^xsd:dateTime;
    sio:count 100;
 .
 
@@ -84,6 +85,7 @@ The difference between prospective and retrospective has come up a lot, mostly b
    a cogs:Table;
    prov:specializationOf <tables/people>;
    prov:wasDerivedFrom   <tables/people/at/2014-Feb-14>;
+   prov:generatedAtTime "2014-02-15T23:55:55+00:00"^^xsd:dateTime;
    sio:count 101;
 .
 ```
