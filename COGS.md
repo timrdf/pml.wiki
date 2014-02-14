@@ -40,3 +40,19 @@ Suggestions:
 * cogs:ValueCalculation is the *result*, not a subclass of ValueOperation.
 * For prospective planning, alignments with http://lov.okfn.org/dataset/lov/details/vocabulary_p-plan.html ?
 * If cogs:precededBy is retrospective among activities, it could be replaced by prov:wasInformedBy.
+
+#### Ramblings
+
+```
+<tables/people>
+   prov:atLocation <odbc/blahblah>;
+.
+
+
+
+:transform_plan
+   a cogs:InsertRow, cogs:Transformation, prov:Plan;
+   :foo "<999,joey,45>";
+.
+```
+
