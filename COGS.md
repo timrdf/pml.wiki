@@ -73,6 +73,10 @@ The difference between prospective and retrospective has come up a lot, mostly b
    a cogs:InsertRow, cogs:Transformation, prov:Activity;
    prov:used <tables/people/at/2014-Feb-14>,
              :joey_row;
+   prov:qualifiedAssociation [
+      a prov:Association;
+      prov:hadPlan <plan/101>;
+   ];
    prov:generated <tables/people/at/2014-Feb-15>;
 .
 
