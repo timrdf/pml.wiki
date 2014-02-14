@@ -78,6 +78,8 @@ The difference between prospective and retrospective has come up a lot, mostly b
       a prov:Association;
       prov:hadPlan <plan/101>;
    ];
+   # An alternative to the association is to just type this activity as an instance of the plan:
+   a <plan/101>;
    prov:generated <tables/people/at/2014-Feb-15>;
 .
 
