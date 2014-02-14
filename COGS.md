@@ -43,6 +43,8 @@ Suggestions:
 
 #### Ramblings
 
+##### Prospective vs. Retrospective cogs:Transformations
+
 The difference between prospective and retrospective has come up a lot, mostly because PROV is only defined as handling retrospective. So I wanted to put together an example of how instances of cogs:Transformation could be modeled as both, and how a prospective instance could become a retrospective instance after it was performed. How can that be done and still be in line with PROV?
 
 ```
