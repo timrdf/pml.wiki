@@ -79,7 +79,7 @@ The difference between prospective and retrospective has come up a lot, mostly b
       prov:hadPlan <plan/101>;
    ];
    # An alternative to the association is to just type this activity as an instance of the plan:
-   a <plan/101>;
+   a <plan/101>; # this means "successful" execution, <plan/101>'s complement would mean unsuccessful.
    prov:generated <tables/people/at/2014-Feb-15>;
 .
 
